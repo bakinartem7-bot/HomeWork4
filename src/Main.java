@@ -6,15 +6,21 @@ public class Main {
         int clientOS = 1;
         if (clientOS == 0) {
             System.out.println("Установите версию приложения для iOS по ссылке");
-        } else if  (clientOS == 1) {
-            System.out.println("Установите версию приложения для Android по ссылке");}
+        } else if (clientOS == 1) {
+            System.out.println("Установите версию приложения для Android по ссылке");
+        }
 
         System.out.println("Задача №2");
-        int clienDeviceYear = 2010;
-        if (clientOS == 0 && clienDeviceYear < 2015 ) {
+        int clienDeviceYear = 2020;
+        if (clientOS == 0 && clienDeviceYear < 2015) {
             System.out.println("Установите облегченную версию приложения для iOS по ссылке");
-        } else if  (clientOS == 1 && clienDeviceYear < 2015 ) {
-            System.out.println("Установите облегченную версию приложения для Android по ссылке");}
+        } else if (clientOS == 0 && clienDeviceYear >= 2015) {
+            System.out.println("Установите версию приложения для iOS по ссылке");
+        } else if (clientOS == 1 && clienDeviceYear < 2015) {
+            System.out.println("Установите облегченную версию приложения для Android по ссылке");
+        } else if (clientOS == 1 && clienDeviceYear >= 2015) {
+            System.out.println("Установите версию приложения для Android по ссылке");
+        }
 
         System.out.println("Задача №3");
         int year = 1760;
@@ -44,7 +50,7 @@ public class Main {
         }
         System.out.println("Задача №5");
         int monthNumber = 12;
-        switch (monthNumber){
+        switch (monthNumber) {
             case 1:
                 System.out.println("Зима.");
                 break;
